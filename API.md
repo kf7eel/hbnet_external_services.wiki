@@ -1,6 +1,6 @@
-The payload of the MQTT messages is JSON. This page describes the various aspects of the implementation of MQTT into HBNet, in the hopes that it is useful for those who want to write an external application/gateway.
+The payload of the MQTT messages is in JSON. This page describes the various aspects of the implementation of MQTT into HBNet, in the hopes that it is useful for those who want to write an external application/gateway.
 
-As of now, all messages are sent with a QOS of 0.
+**All messages are sent with a QOS of 0.**
 
 ### Topic Structure
 
@@ -18,3 +18,11 @@ Service announcements: `ANNOUNCE`
 Application messages: `APP/[APP NAME]`
 
 Message to user: `MSG/[GATEWAY CALLSIGN]/[DMR ID]`
+
+### Message Payloads
+
+Here is an example of a payload going from one network to another:
+
+Example of payload going from network to application:
+
+Example of announcement. This is sent to topic `ANNOUNCE` so other networks and applications are aware:
