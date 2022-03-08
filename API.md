@@ -9,7 +9,7 @@ All networks and applications publish to the topic `ANOUNCE` to announce their p
 Network gateways are subscribed to `MSG/[GATEWAY CALLSIGN]/[DMR ID]` for incoming messages destined for a radio user.
 For example, a message to 1234567 on network ABCDE would be published to `MSG/ABCDE/1234567`.
 
-External applications should be subscribed to `APP/[APP NAME]`. For example, application TEST should be subscribed to 1APP/TEST` to receive messages from radio users.
+External applications should be subscribed to `APP/[APP NAME]`. For example, application TEST should be subscribed to `APP/TEST` to receive messages from radio users.
 
 #### Summmary:
 
