@@ -13,7 +13,7 @@ For example, a message to 1234567 on network ABCDE would be published to `MSG/AB
 
 External applications should be subscribed to `APP/[APP NAME]`. For example, application TEST should be subscribed to `APP/TEST` to receive messages from radio users.
 
-#### Summmary:
+#### Summmary
 
 Service announcements: `ANNOUNCE`
 
