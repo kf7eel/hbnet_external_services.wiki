@@ -6,6 +6,8 @@ The payload of the MQTT messages is in JSON. This page describes the various asp
 
 All networks and applications publish to the topic `ANOUNCE` to announce their presence.
 
+The topic `ANNOUNCE/MQTT` contains announcements from the MQTT server operator. This is intended for maintenance announcements, etc.
+
 Network gateways are subscribed to `MSG/[GATEWAY CALLSIGN]/[DMR ID]` for incoming messages destined for a radio user.
 For example, a message to 1234567 on network ABCDE would be published to `MSG/ABCDE/1234567`.
 
@@ -14,6 +16,8 @@ External applications should be subscribed to `APP/[APP NAME]`. For example, app
 #### Summmary:
 
 Service announcements: `ANNOUNCE`
+
+Announcements from MQTT server operator: `ANNOUNCE/MQTT`
 
 Application messages: `APP/[APP NAME]`
 
