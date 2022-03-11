@@ -30,3 +30,9 @@ Here is an example of a payload going from one network to another:
 Example of payload going from network to application:
 
 Example of announcement. This is sent to topic `ANNOUNCE` so other networks and applications are aware:
+
+### Payload Data
+
+#### Payloads
+
+####Summary
