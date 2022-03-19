@@ -12,4 +12,8 @@ Only supports city names at this time.
 
 ## EMAIL - E-Mail gateway
 
-Add cool stuff here.
+| Command | Action |
+|---|---|
+| REGISTER | Register DMR ID with gateway. |
+| ADD | Add shortcut to email address.
+| GET | Retrieve emails.|
