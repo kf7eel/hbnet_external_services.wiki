@@ -9,3 +9,7 @@ Get current conditions for a city. SMS should look like ` #WX [CITY]`.
 Example: `#WX chicago`
 
 Only supports city names at this time.
+
+## EMAIL - E-Mail gateway
+
+Add cool stuff here.
